@@ -1,0 +1,41 @@
+# Dependencias
+node_modules/
+
+# Builds de frontend y backend
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Configuración del sistema/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Lock de sistema
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
